@@ -1,0 +1,122 @@
+body{
+    background-color: beige;
+}
+
+#topbar{
+    background-color: #106eea;
+    color: white;
+    padding-top: 10px;
+    padding-bottom: 10px ;
+}
+
+#topbar a{
+    color: white;
+    text-decoration: none;
+}
+
+#topbar i{
+    margin-left: 10px;
+}
+
+#menu{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#menu a{
+    color: black;
+    text-decoration: none;
+}
+
+.textomediano{
+    font-size: 30px !important;
+    font-weight: bold;
+}
+
+#hero{
+    background-image: url("../img/fondo.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+}
+
+.azulito{
+    color: #106eea;
+}
+
+.sombras{
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+}
+
+#info-extra{
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.margen{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+
+.icono-grande{
+    font-size: 50px;
+    color: #106eea;
+}
+.margen_30{
+    margin: 30px;
+}
+
+.margen_lados{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.titulo_peque{
+    color: #034dae;
+    font-weight: bold;
+    background-color: aliceblue;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+#about{
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color:#e9e8e8 ;
+}
+
+.marge_10{
+    margin-right: 20px;
+}
+
+.botoncito{
+    color: #003d8e;
+    padding: 10px 20px;
+    background-color: #baeaf6;
+    border-radius: 20px;
+}
+
+.margen-top{
+    margin-top: 20px;
+}
+
+footer{
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.hero2{
+    background-color: #106eea;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+}
+
+.margen_adentro_arriba_abajo{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
